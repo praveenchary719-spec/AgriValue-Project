@@ -1,0 +1,204 @@
+ :root {
+  --primary: #1b8a5a;
+  --primary-dark: #0f5b39;
+  --accent: #f4b000;
+  --bg-dark: #06110c;
+  --text: #111827;
+  --muted: #6b7280;
+  --card-bg: rgba(255, 255, 255, 0.96);
+  --radius: 16px;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --transition: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body.login-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #1b4332, #020617 60%);
+  color: #fff;
+}
+
+/* Background illustration feel */
+.login-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+
+/* Left side text */
+.login-left h1 {
+  font-size: clamp(2rem, 3vw + 0.6rem, 2.6rem);
+  margin-bottom: 0.8rem;
+}
+
+.login-left h1 span {
+  color: var(--accent);
+}
+
+.login-left p {
+  max-width: 420px;
+  color: #e5e7eb;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+/* Glass card */
+.login-card {
+  background: linear-gradient(
+      135deg,
+      rgba(12, 148, 99, 0.22),
+      rgba(15, 23, 42, 0.9)
+    ),
+    var(--card-bg);
+  border-radius: var(--radius);
+  padding: 2.2rem 2.1rem 2.4rem;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  backdrop-filter: blur(14px);
+}
+
+.login-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.login-card .subtitle {
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+/* Form controls */
+form {
+  width: 100%;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+  color: #e5e7eb;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.85);
+  color: #f9fafb;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition),
+    background var(--transition), transform var(--transition);
+}
+
+.input-group input::placeholder {
+  color: #9ca3af;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(244, 176, 0, 0.7);
+  background: rgba(15, 23, 42, 0.95);
+  transform: translateY(-1px);
+}
+
+/* Remember + Forgot */
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.3rem;
+  font-size: 0.85rem;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #e5e7eb;
+}
+
+.remember input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+/* Button */
+.btn-login {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, var(--accent), #ffe27a);
+  color: #1f2933;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: transform var(--transition), box-shadow var(--transition),
+    filter var(--transition);
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  filter: brightness(1.05);
+}
+
+/* Footer text */
+.switch-text {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.86rem;
+  color: #e5e7eb;
+}
+
+/* Links */
+.link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .login-wrapper {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .login-left {
+    text-align: center;
+  }
+
+  .login-left p {
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AgriValue Hub | Login</title>
+  <link rel="stylesheet" href="login.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body class="login-body">
+  <div class="login-wrapper">
+    <div class="login-left">
+      <h1>AgriValue<span>Hub</span></h1>
+      <p>
+        Sign in as Admin, Farmer or Buyer to manage value‑added farm products
+        and support rural entrepreneurship.
+      </p>
+    </div>
+
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Login to continue to your dashboard.</p>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <label for="role">Login as</label>
+          <select id="role" name="role" required>
+            <option value="farmer">Farmer</option>
+            <option value="buyer">Buyer</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email / Mobile</label>
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Enter your registered email or mobile"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+
+        <div class="login-options">
+          <label class="remember">
+            <input type="checkbox" />
+            Remember me
+          </label>
+          <a href="#" class="link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-login">Login</button>
+
+        <p class="switch-text">
+          New to AgriValue Hub?
+          <a href="#" class="link">Create account</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
